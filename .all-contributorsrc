@@ -324,7 +324,7 @@
     },
     {
       "login": "aguadotzn",
-      "name": "Adrián",
+      "name": "Adrián Aguado",
       "avatar_url": "https://avatars.githubusercontent.com/u/22575055?v=4",
       "profile": "https://github.com/aguadotzn",
       "contributions": [
@@ -591,6 +591,15 @@
       "name": "josep sitjar",
       "avatar_url": "https://avatars.githubusercontent.com/u/6552008?v=4",
       "profile": "http://josepsitjar.wordpress.com",
+      "contributions": [
+        "communities-directory"
+      ]
+    },
+    {
+      "login": "leandrods04",
+      "name": "Leandro Delli Santi",
+      "avatar_url": "https://avatars.githubusercontent.com/u/114834794?v=4",
+      "profile": "https://github.com/LeandroDS04",
       "contributions": [
         "communities-directory"
       ]
